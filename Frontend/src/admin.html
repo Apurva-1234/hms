@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - HealthBridge</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex relative">
+
+<!-- Toast Container -->
+<div id="toast" class="hidden fixed top-5 right-5 px-4 py-2 rounded-lg shadow-lg text-white z-50 transition-all duration-300"></div>
+
+<!-- Sidebar -->
+<div class="w-64 bg-gray-800 flex-shrink-0 shadow-xl">
+  <div class="p-6 text-2xl font-bold text-red-400 border-b border-gray-700">Admin Panel</div>
+  <nav class="p-4 space-y-2">
+    <a href="#" class="block p-3 rounded-lg bg-gray-700 hover:bg-gray-600 transition duration-150 font-medium">Dashboard Overview</a>
+    <a href="#" class="block p-3 rounded-lg hover:bg-gray-700 transition duration-150">Manage Staff</a>
+    <a href="#" class="block p-3 rounded-lg hover:bg-gray-700 transition duration-150">Reports</a>
+    <a href="#" class="block p-3 rounded-lg hover:bg-gray-700 transition duration-150">System Logs</a>
+    <a href="#" class="block p-3 rounded-lg hover:bg-gray-700 transition duration-150 text-red-400">Settings & Security</a>
+  </nav>
+</div>
+
+<!-- Main Content -->
+<div class="flex-grow p-8 overflow-y-auto">
+  <!-- Header Image -->
+  <img src="../assets/images/admin.jpg" alt="Admin Banner" class="w-full h-48 object-cover rounded-xl shadow-lg mb-8">
+
+  <!-- Welcome Header -->
+  <header class="mb-8">
+    <h1 class="text-4xl font-extrabold text-red-400 mb-2">Welcome, Admin</h1>
+    <p class="text-gray-400">Manage staff, appointments, and system reports efficiently.</p>
+    <!-- Example button to test toast -->
+    <button onclick="showToast('This is a test success message!', 'success')" 
+            class="mt-4 bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg">
+      Test Toast
+    </button>
+  </header>
+
+  <!-- Metric Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-red-500">
+      <p class="text-sm text-gray-400 uppercase">Active Staff</p>
+      <p class="text-3xl font-bold mt-2 text-red-400">145</p>
+    </div>
+    <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-yellow-500">
+      <p class="text-sm text-gray-400 uppercase">Unresolved Tickets</p>
+      <p class="text-3xl font-bold mt-2 text-yellow-400">12</p>
+    </div>
+    <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-green-500">
+      <p class="text-sm text-gray-400 uppercase">Revenue (Q3)</p>
+      <p class="text-3xl font-bold mt-2 text-green-400">$2.4M</p>
+    </div>
+  </div>
+
+  <!-- Recent System Activity -->
+  <div class="mt-8 bg-gray-800 p-6 rounded-xl shadow-lg">
+    <h2 class="text-2xl font-semibold mb-4 text-red-400">Recent System Activity</h2>
+    <ul class="space-y-3 text-gray-300">
+      <li class="border-b border-gray-700 pb-2">User [DR-553] updated patient records. <span class="text-xs text-gray-500 float-right">2 min ago</span></li>
+      <li class="border-b border-gray-700 pb-2">New staff registered: Jane Smith (Reception). <span class="text-xs text-gray-500 float-right">1 hour ago</span></li>
+      <li>Database backup initiated. Status: Complete. <span class="text-xs text-gray-500 float-right">4 hours ago</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Include main.js -->
+<script src="../assets/scripts/main.js"></script>
+
+</body>
+</html>

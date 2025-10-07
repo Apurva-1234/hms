@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - HealthBridge</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:'Inter',sans-serif;}</style>
+</head>
+<body class="bg-cyan-50 min-h-screen flex items-center justify-center">
+<div class="bg-white p-10 rounded-xl shadow-2xl max-w-lg w-full">
+  <h1 class="text-3xl font-bold text-cyan-700 mb-6 text-center">New Patient Registration</h1>
+  <form id="register-form" onsubmit="return false;">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <input type="text" id="reg-name" placeholder="Full Name" class="w-full px-4 py-2 border rounded-lg">
+      <input type="email" id="reg-email" placeholder="Email" class="w-full px-4 py-2 border rounded-lg">
+      <input type="tel" id="reg-phone" placeholder="Phone Number" class="w-full px-4 py-2 border rounded-lg">
+      <input type="date" id="reg-dob" class="w-full px-4 py-2 border rounded-lg">
+      <input type="password" id="reg-password" placeholder="Password" class="w-full px-4 py-2 border rounded-lg">
+      <input type="password" id="reg-confirm-password" placeholder="Confirm Password" class="w-full px-4 py-2 border rounded-lg">
+    </div>
+    <button id="register-btn" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white py-3 rounded-lg font-bold mt-4">Register</button>
+  </form>
+  <p class="mt-4 text-center text-gray-600">Already registered? <a href="login.html" class="text-cyan-700 font-medium">Login</a></p>
+</div>
+<div id="toast" class="hidden fixed top-5 right-5 px-4 py-2 rounded-lg text-white"></div>
+<script src="../assets/scripts/main.js"></script>
+</body>
+</html>

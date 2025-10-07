@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="flex min-h-screen bg-gray-100">
+
+<!-- Sidebar -->
+<div class="w-64 bg-white shadow-lg p-6 flex-shrink-0">
+    <h2 class="text-2xl font-bold mb-6 text-cyan-600">Dr. Dashboard</h2>
+    <nav class="space-y-2">
+        <a href="#" class="block p-3 rounded-lg hover:bg-cyan-50">Today's Appointments</a>
+        <a href="#" class="block p-3 rounded-lg hover:bg-cyan-50">Patient Records</a>
+        <a href="#" class="block p-3 rounded-lg hover:bg-cyan-50">Add Prescription</a>
+    </nav>
+</div>
+
+<!-- Main Content -->
+<div class="flex-grow p-8">
+    <h1 class="text-3xl font-bold mb-6 text-cyan-600">Welcome, Dr. Amelia Reed</h1>
+
+    <!-- Appointment Section -->
+    <div class="bg-white p-6 rounded-xl shadow mb-6">
+        <h2 class="text-xl font-semibold mb-4 text-cyan-600">Today's Appointments</h2>
+        <table class="w-full text-left border border-gray-300">
+            <thead class="bg-gray-50">
+                <tr>
+                    <th class="px-4 py-2 border">Patient Name</th>
+                    <th class="px-4 py-2 border">Time</th>
+                    <th class="px-4 py-2 border">Department</th>
+                    <th class="px-4 py-2 border">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="hover:bg-gray-100">
+                    <td class="px-4 py-2 border">John Doe</td>
+                    <td class="px-4 py-2 border">10:00 AM</td>
+                    <td class="px-4 py-2 border">Cardiology</td>
+                    <td class="px-4 py-2 border">
+                        <button onclick="showToast('Prescription added!', 'success')"
+                        class="bg-cyan-500 hover:bg-cyan-600 text-white py-1 px-3 rounded">Add Prescription</button>
+                    </td>
+                </tr>
+                <!-- More rows as needed -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Pending Tasks -->
+    <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="text-xl font-semibold mb-4 text-cyan-600">Pending Tasks</h2>
+        <ul class="list-disc list-inside">
+            <li>Review lab results for Patient ID: 3490</li>
+            <li>Complete discharge summary for Ms. K. Thompson</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Toast container -->
+<div id="toast-container" class="fixed top-5 right-5 space-y-2 z-50"></div>
+
+<script src="../assets/scripts/main.js"></script>
+</body>
+</html>

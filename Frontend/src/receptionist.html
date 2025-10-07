@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptionist Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body class="flex min-h-screen bg-gray-100">
+
+<!-- Sidebar -->
+<div class="w-64 bg-white shadow-lg p-6 flex-shrink-0">
+    <h2 class="text-2xl font-bold mb-6 text-green-600">Reception Desk</h2>
+    <nav class="space-y-2">
+        <a href="#" class="block p-3 rounded-lg hover:bg-green-50">Check-in / Check-out</a>
+        <a href="#" class="block p-3 rounded-lg hover:bg-green-50">Manage Scheduling</a>
+        <a href="#" class="block p-3 rounded-lg hover:bg-green-50">Patient Lookup</a>
+        <a href="#" class="block p-3 rounded-lg hover:bg-green-50">Billing Support</a>
+    </nav>
+</div>
+
+<!-- Main Content -->
+<div class="flex-grow p-8">
+    <h1 class="text-3xl font-bold mb-6 text-green-600">Welcome, Receptionist</h1>
+
+    <!-- Patients Waiting -->
+    <div class="bg-white p-6 rounded-xl shadow mb-6">
+        <h2 class="text-xl font-semibold mb-4 text-green-600">Patients Waiting</h2>
+        <ul class="space-y-3">
+            <li class="flex justify-between items-center bg-gray-50 p-3 rounded">
+                <span>Patient ID: 7721 - Lisa Nguyen (9:30 AM)</span>
+                <button onclick="showToast('Patient checked in!', 'success')"
+                    class="bg-green-500 hover:bg-green-600 text-white py-1 px-3 rounded">Check-in</button>
+            </li>
+            <li class="flex justify-between items-center bg-gray-50 p-3 rounded">
+                <span>Patient ID: 3490 - David Kim (9:45 AM)</span>
+                <button onclick="showToast('Patient checked in!', 'success')"
+                    class="bg-green-500 hover:bg-green-600 text-white py-1 px-3 rounded">Check-in</button>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Quick Patient Search -->
+    <div class="bg-white p-6 rounded-xl shadow">
+        <h2 class="text-xl font-semibold mb-4 text-green-600">Quick Patient Search</h2>
+        <div class="flex gap-2">
+            <input type="text" placeholder="Enter Patient ID or Name"
+                   class="flex-grow border px-3 py-2 rounded">
+            <button onclick="showToast('Search not implemented yet', 'error')"
+                class="bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded">Search</button>
+        </div>
+    </div>
+</div>
+
+<!-- Toast container -->
+<div id="toast-container" class="fixed top-5 right-5 space-y-2 z-50"></div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
